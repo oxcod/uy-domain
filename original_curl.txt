@@ -1,0 +1,20 @@
+curl 'https://www.hostingenlaweb.com/clientes/index.php?rp=/domain/check' \
+  -H 'accept: */*' \
+  -H 'accept-language: zh-CN,zh;q=0.9,en;q=0.8,zh-TW;q=0.7,es;q=0.6' \
+  -H 'cache-control: no-cache' \
+  -H 'content-type: application/x-www-form-urlencoded; charset=UTF-8' \
+  -b '_ga=GA1.2.645935091.1763976560; _gid=GA1.2.830221690.1763976561; WHMCSea5C5T8pxFhu=80ba6044fe0bd0ae584dcad8460eb292; _ga_R73CP76XF6=GS2.1.s1763976560$o1$g1$t1763976596$j24$l0$h0' \
+  -H 'dnt: 1' \
+  -H 'origin: https://www.hostingenlaweb.com' \
+  -H 'pragma: no-cache' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://www.hostingenlaweb.com/clientes/cart.php?a=add&domain=register&query=yu.uy' \
+  -H 'sec-ch-ua: "Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "Windows"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36' \
+  -H 'x-requested-with: XMLHttpRequest' \
+  --data-raw 'token=649f2220fc8edcbdd46d5f0471d6c654bb36a537&a=checkDomain&domain=u.uy&type=domain'
